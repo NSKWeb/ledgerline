@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="380" viewBox="0 0 1040 380" role="img" aria-labelledby="title desc">
+  <title id="title">How Ledgerline works</title>
+  <desc id="desc">Pipeline from raw material to Blogspot-ready HTML: input, extraction, generation, SEO kit, output.</desc>
+
+  <rect width="1040" height="380" fill="#fbf8ef"/>
+  <rect x="0" y="0" width="1040" height="4" fill="#1c1712"/>
+
+  <rect x="22" y="30" width="12" height="12" fill="#d94f2b"/>
+  <text x="44" y="43" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="28" fill="#1c1712">How Ledgerline works</text>
+  <text x="46" y="64" font-family="'Space Mono', ui-monospace, monospace" font-size="12" fill="#7a6f62">FROM RAW MATERIAL TO BLOGSPOT-READY HTML</text>
+
+  <g font-family="'Space Mono', ui-monospace, monospace">
+    <g>
+      <rect x="36" y="102" width="168" height="150" fill="#1c1712" rx="10"/>
+      <rect x="30" y="96" width="168" height="150" fill="#f5f0e4" stroke="#1c1712" stroke-width="3" rx="10"/>
+      <rect x="42" y="108" width="34" height="22" fill="#d94f2b" rx="4"/>
+      <text x="59" y="123" text-anchor="middle" font-size="11" font-weight="bold" fill="#f5f0e4">01</text>
+      <text x="114" y="158" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="16" fill="#1c1712">Raw material</text>
+      <text x="114" y="184" text-anchor="middle" font-size="11" fill="#4d443a">paste · upload · URL</text>
+      <text x="114" y="200" text-anchor="middle" font-size="11" fill="#4d443a">.txt .csv .json .md</text>
+    </g>
+    <g>
+      <rect x="242" y="102" width="168" height="150" fill="#1c1712" rx="10"/>
+      <rect x="236" y="96" width="168" height="150" fill="#f5f0e4" stroke="#1c1712" stroke-width="3" rx="10"/>
+      <rect x="248" y="108" width="34" height="22" fill="#d94f2b" rx="4"/>
+      <text x="265" y="123" text-anchor="middle" font-size="11" font-weight="bold" fill="#f5f0e4">02</text>
+      <text x="320" y="158" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="16" fill="#1c1712">Extract</text>
+      <text x="320" y="184" text-anchor="middle" font-size="11" fill="#4d443a">press-release dateline</text>
+      <text x="320" y="200" text-anchor="middle" font-size="11" fill="#4d443a">unit-aware spec fields</text>
+      <text x="320" y="216" text-anchor="middle" font-size="11" fill="#4d443a">quotes &amp; company</text>
+    </g>
+    <g>
+      <rect x="448" y="102" width="168" height="150" fill="#1c1712" rx="10"/>
+      <rect x="442" y="96" width="168" height="150" fill="#f5f0e4" stroke="#1c1712" stroke-width="3" rx="10"/>
+      <rect x="454" y="108" width="34" height="22" fill="#d94f2b" rx="4"/>
+      <text x="471" y="123" text-anchor="middle" font-size="11" font-weight="bold" fill="#f5f0e4">03</text>
+      <text x="526" y="158" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="16" fill="#1c1712">Generate</text>
+      <text x="526" y="184" text-anchor="middle" font-size="11" fill="#4d443a">AI polish via your LLM</text>
+      <text x="526" y="200" text-anchor="middle" font-size="11" fill="#4d443a">or deterministic</text>
+      <text x="526" y="216" text-anchor="middle" font-size="11" fill="#4d443a">template fallback</text>
+    </g>
+    <g>
+      <rect x="654" y="102" width="168" height="150" fill="#1c1712" rx="10"/>
+      <rect x="648" y="96" width="168" height="150" fill="#f5f0e4" stroke="#1c1712" stroke-width="3" rx="10"/>
+      <rect x="660" y="108" width="34" height="22" fill="#d94f2b" rx="4"/>
+      <text x="677" y="123" text-anchor="middle" font-size="11" font-weight="bold" fill="#f5f0e4">04</text>
+      <text x="732" y="158" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="16" fill="#1c1712">SEO kit</text>
+      <text x="732" y="184" text-anchor="middle" font-size="11" fill="#4d443a">SEO title · meta</text>
+      <text x="732" y="200" text-anchor="middle" font-size="11" fill="#4d443a">description · slug</text>
+      <text x="732" y="216" text-anchor="middle" font-size="11" fill="#4d443a">labels / tags</text>
+    </g>
+    <g>
+      <rect x="860" y="102" width="168" height="150" fill="#1c1712" rx="10"/>
+      <rect x="854" y="96" width="168" height="150" fill="#f5f0e4" stroke="#1c1712" stroke-width="3" rx="10"/>
+      <rect x="866" y="108" width="34" height="22" fill="#d94f2b" rx="4"/>
+      <text x="883" y="123" text-anchor="middle" font-size="11" font-weight="bold" fill="#f5f0e4">05</text>
+      <text x="938" y="158" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="16" fill="#1c1712">Blogspot HTML</text>
+      <text x="938" y="184" text-anchor="middle" font-size="11" fill="#4d443a">copy-ready markup</text>
+      <text x="938" y="200" text-anchor="middle" font-size="11" fill="#4d443a">styled spec table</text>
+      <text x="938" y="216" text-anchor="middle" font-size="11" fill="#4d443a">one-click copy</text>
+    </g>
+
+    <g stroke="#d94f2b" stroke-width="3" fill="#d94f2b">
+      <line x1="200" y1="171" x2="226" y2="171"/>
+      <polygon points="226,171 217,165 217,177"/>
+      <line x1="406" y1="171" x2="432" y2="171"/>
+      <polygon points="432,171 423,165 423,177"/>
+      <line x1="612" y1="171" x2="638" y2="171"/>
+      <polygon points="638,171 629,165 629,177"/>
+      <line x1="818" y1="171" x2="844" y2="171"/>
+      <polygon points="844,171 835,165 835,177"/>
+    </g>
+  </g>
+
+  <text x="520" y="330" text-anchor="middle" font-family="'Space Mono', ui-monospace, monospace" font-size="11" fill="#7a6f62">NO DATABASE · PER-BROWSER HISTORY · SHARED-KEY LLM · OPEN TO ALL VISITORS</text>
+  <rect x="0" y="376" width="1040" height="4" fill="#1c1712"/>
+</svg>
