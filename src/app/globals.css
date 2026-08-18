@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f5f0e4;
+  --color-paper-deep: #ece4cf;
+  --color-paper-wash: #fbf8ef;
+  --color-ink: #1c1712;
+  --color-ink-soft: #4d443a;
+  --color-ink-faint: #7a6f62;
+  --color-signal: #d94f2b;
+  --color-signal-deep: #a83a1e;
+  --color-mustard: #d9a338;
+  --color-olive: #66703c;
+  --color-navy: #23425e;
+
+  --font-display: "Fraunces", "Georgia", serif;
+  --font-sans: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "Space Mono", "Courier New", monospace;
+
+  --shadow-brut: 5px 5px 0 0 var(--color-ink);
+  --shadow-brut-sm: 3px 3px 0 0 var(--color-ink);
+  --shadow-brut-lg: 8px 8px 0 0 var(--color-ink);
+  --shadow-brut-signal: 5px 5px 0 0 var(--color-signal);
+}
+
+@layer base {
+  html {
+    background: var(--color-paper);
+  }
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-feature-settings: "ss01" on;
+  }
+  ::selection {
+    background: var(--color-signal);
+    color: var(--color-paper-wash);
+  }
+}
+
+@layer components {
+  .brut-card {
+    @apply border-2 border-ink bg-paper-wash shadow-brut;
+  }
+  .brut-card-hover {
+    @apply border-2 border-ink bg-paper-wash shadow-brut transition-all duration-150 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-brut-lg;
+  }
+  .brut-input {
+    @apply w-full border-2 border-ink bg-paper-wash px-3 py-2 text-sm text-ink placeholder:text-ink-faint focus:outline-none focus:ring-2 focus:ring-signal;
+  }
+  .brut-textarea {
+    @apply w-full border-2 border-ink bg-paper-wash px-3 py-2 font-mono text-sm leading-relaxed text-ink placeholder:text-ink-faint focus:outline-none focus:ring-2 focus:ring-signal;
+  }
+  .eyebrow {
+    @apply font-mono text-[11px] font-bold uppercase tracking-[0.2em] text-signal;
+  }
+  .rule {
+    @apply border-t-2 border-ink;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .text-pretty {
+    text-wrap: pretty;
+  }
+}
