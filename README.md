@@ -142,4 +142,5 @@ Build with `npm run build`, then deploy as a standard Next.js app on [Vercel](ht
 
 ## 📄 License
 
-Private project — all rights reserved.
+This project is licensed under the **MIT License** — see the [LICENSE](./LICENSE) file for details.
+
